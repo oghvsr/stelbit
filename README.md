@@ -27,11 +27,3 @@ StelBit v0.4 restructures the raw v0.3 foundation into a pitch-black OLED contro
 - **Dynamic Island Navigation Centre:** Unified dock spanning `Home`, `Devices`, `Cloud`, and two reserved slots (`Agent` and `Command Line`) built for the upcoming intelligence layers.
 
 ---
-
-## Integrated Vision — What StelBit Unlocks (Layer 2 · Roadmap & Research)
-
-StelBit is the hardware-level substrate for four integrated modules:
-1. **System-Level Agent Backbone:** Gives an autonomous software agent native visibility, task dispatch, and regulation across every connected device.
-2. **Cognitive AI Companion (Not a Servant Bot):** Uses deep cross-device context to power an opinionated daily AI peer capable of independent thought, perspective, and real pushback.
-3. **Bio-Inspired Low-Overhead Encoding:** Compact data structures aimed at cutting cross-node bandwidth bottlenecks on constrained links.
-4. **Thermal-Aware Routing & Local Safeguards:** Heat- and latency-aware AI routing paired with strict on-device privacy protocols—engineered to scale from a local internal web to remote trusted devices.
